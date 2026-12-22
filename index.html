@@ -62,11 +62,11 @@ a{color:inherit}
 .menu a{font-family:var(--label);font-size:clamp(13px,1.3vw,16px);letter-spacing:.16em;text-transform:uppercase;text-decoration:none;position:relative;padding:6px 0}
 .menu a::after{content:"";position:absolute;left:0;right:100%;bottom:0;height:3px;background:var(--riso);transition:right .25s ease}
 .menu a:hover::after,.menu a:focus-visible::after{right:0}
-.menu a.donate-pill{background:#2b7bff;color:#fff;padding:7px 14px;border-radius:999px;box-shadow:0 0 18px rgba(43,123,255,.45);transition:background .25s ease,color .25s ease}
+.menu a.donate-pill{white-space:nowrap;background:#2b7bff;color:#fff;padding:7px 14px;border-radius:999px;box-shadow:0 0 18px rgba(43,123,255,.45);transition:background .25s ease,color .25s ease}
 .menu a.donate-pill::after{display:none}
 .menu a.donate-pill:hover,.menu a.donate-pill:focus-visible{background:var(--paper);color:#1d4ed8}
 /* Phones: Contact, Links and About sit beside the logo; Donate wraps to its own line */
-@media (max-width:600px){.nav,.nav.solid{flex-wrap:nowrap;align-items:flex-start;gap:8px 12px;padding:14px 16px}.brand{font-size:clamp(15px,4.4vw,19px);line-height:1.5}.menu{flex:1 1 auto;min-width:0;flex-wrap:wrap;justify-content:flex-end;gap:10px 14px}.menu a{font-size:11px;letter-spacing:.1em}.menu li:last-child{flex-basis:100%;display:flex;justify-content:flex-end}.menu a.donate-pill{padding:7px 16px}.section{scroll-margin-top:110px}}
+@media (max-width:760px){.nav,.nav.solid{flex-wrap:nowrap;align-items:flex-start;gap:8px 12px;padding:14px 16px}.brand{font-size:clamp(15px,4.4vw,19px);line-height:1.5}.menu{flex:1 1 auto;min-width:0;flex-wrap:wrap;justify-content:flex-end;gap:10px 14px}.menu a{font-size:11px;letter-spacing:.1em}.menu li:last-child{flex-basis:100%;display:flex;justify-content:flex-end}.menu a.donate-pill{padding:7px 16px}.section{scroll-margin-top:110px}}
 @media (max-width:370px){.menu{gap:8px 10px}.menu a{font-size:10px;letter-spacing:.06em}}
 </style>
 <nav class="nav" id="nav" aria-label="Main">
@@ -75,7 +75,7 @@ a{color:inherit}
     <li><a href="#contact">Contact</a></li>
     <li><a href="#links">Links</a></li>
     <li><a href="#about">About</a></li>
-    <li><a class="donate-pill" href="#donate">Donate</a></li>
+    <li><a class="donate-pill" href="#donate">Support Live Music</a></li>
   </ul>
 </nav>
 
